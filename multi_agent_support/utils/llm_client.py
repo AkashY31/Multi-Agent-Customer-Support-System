@@ -19,7 +19,7 @@ from google.genai import types
 logger = logging.getLogger(__name__)
 
 # ── Your API key here ──────────────────────────────────────────────────────────
-GEMINI_API_KEY = "#########QyEPhkS4DXLYZXFN24"   # ← paste your key here
+GEMINI_API_KEY = "AIzaSyADuzhXag8Qu92heQyEPhkS4DXLYZXFN24"   # ← paste your key here
 DEFAULT_MODEL  = "gemma-3-27b-it"              # free on Google AI Studio
 
 # Create the client once
